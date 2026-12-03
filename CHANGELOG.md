@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Built on the newest `@rljson` packages
+
+- `@rljson/rljson` is the newest
+  releases, all on `@rljson/rljson` 0.0.92, so an application that uses
+  this package gets one copy of each.
+- `pnpm run lint` type-checks first (`tsc --noEmit`): a type error fails
+  the lint, and with it the commit check.
+
 ### The rljson DNA 0.4.0: docs language first, no prompts hook
 
 - `@rljson/dna-rljson` 0.4.0, on dna-gg 2.0: the guides and templates of the
